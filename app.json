@@ -14,12 +14,15 @@
             "**/*"
         ],
         "ios": {
-            "supportsTablet": true,
+            "supportsTablet": false,
             "bundleIdentifier": "ai.aiproposalbuilderpro.app",
             "buildNumber": "12",
             "icon": "./assets/app-icon.png",
             "infoPlist": {
-                "ITSAppUsesNonExemptEncryption": false
+                "ITSAppUsesNonExemptEncryption": false,
+                "UIDeviceFamily": [
+                    1
+                ]
             }
         },
         "android": {
