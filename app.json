@@ -16,7 +16,7 @@
         "ios": {
             "supportsTablet": false,
             "bundleIdentifier": "ai.aiproposalbuilderpro.app",
-            "buildNumber": "12",
+            "buildNumber": "13",
             "icon": "./assets/app-icon.png",
             "infoPlist": {
                 "ITSAppUsesNonExemptEncryption": false,
