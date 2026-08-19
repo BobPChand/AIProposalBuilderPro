@@ -27,10 +27,7 @@
     "submit": {
         "production": {
             "ios": {
-                "ascAppId": "6795848281",
-                "ascApiKeyPath": "./AuthKey_FZBS4JMXEDI2.p8",
-                "ascApiKeyIssuerId": "a5c5d541-229b-498d-bc8c-0d0da6e204a3",
-                "ascApiKeyId": "FZBS4JMXEDI2"
+                "ascAppId": "6795848281"
             }
         }
     }
