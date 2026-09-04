@@ -12,7 +12,7 @@ export default function HomeScreen({ navigation }) {
             <Ionicons name="document-text" size={30} color="#fff" />
           </View>
           <Text style={styles.title}>AI Proposal Builder Pro</Text>
-          <Text style={styles.subtitle}>Win more clients with AI-crafted proposals in seconds</Text>
+          <Text style={styles.subtitle}>Win more clients with AI-crafted proposals & pitch videos in seconds</Text>
         </View>
 
         <TouchableOpacity style={styles.actionCard} onPress={() => navigation.navigate('Proposals', { mode: 'proposal' })}>
@@ -33,6 +33,17 @@ export default function HomeScreen({ navigation }) {
           <View style={styles.actionText}>
             <Text style={styles.actionTitle}>Create a Pitch Deck</Text>
             <Text style={styles.actionDesc}>Investor-ready pitch outlines in seconds</Text>
+          </View>
+          <Ionicons name="chevron-forward" size={20} color="#C7C7CC" />
+        </TouchableOpacity>
+
+        <TouchableOpacity style={styles.actionCard} onPress={() => navigation.navigate('AI Pitch Video')}>
+          <View style={[styles.actionIcon, { backgroundColor: '#EBF3FF' }]}>
+            <Ionicons name="videocam" size={22} color="#4A90E2" />
+          </View>
+          <View style={styles.actionText}>
+            <Text style={styles.actionTitle}>AI Pitch Video</Text>
+            <Text style={styles.actionDesc}>Generate AI avatar video presentations for your proposals</Text>
           </View>
           <Ionicons name="chevron-forward" size={20} color="#C7C7CC" />
         </TouchableOpacity>
