@@ -11,6 +11,7 @@ import HistoryScreen from './src/screens/HistoryScreen';
 import SettingsScreen from './src/screens/SettingsScreen';
 import PaywallScreen from './src/screens/PaywallScreen';
 import AvatarVideoScreen from './src/screens/AvatarVideoScreen';
+import MotionVideoScreen from './src/screens/MotionVideoScreen';
 import { initPurchases } from './src/services/RevenueCatService';
 
 const Tab = createBottomTabNavigator();
@@ -40,6 +41,9 @@ export default function App() {
           />
           <Tab.Screen name="AI Pitch Video" component={AvatarVideoScreen}
             options={{ tabBarIcon: ({ color }) => <Ionicons name="videocam" size={24} color={color} /> }}
+          />
+          <Tab.Screen name="Motion Video" component={MotionVideoScreen}
+            options={{ tabBarIcon: ({ color }) => <Ionicons name="film" size={24} color={color} /> }}
           />
           <Tab.Screen name="History" component={HistoryScreen}
             options={{ tabBarIcon: ({ color }) => <Ionicons name="time" size={24} color={color} /> }}
